@@ -34,11 +34,15 @@ Upstream contributions to open source projects, runtimes, and developer ecosyste
 ### Merged Upstream
 
 - **[Tutte Institute / toponymy](https://github.com/TutteInstitute/toponymy)** &nbsp; ![PR Merged](https://img.shields.io/badge/PR-Merged-blueviolet?style=flat-square)<br>
-  Contributed core clustering architecture and integrations: `PLSCANClusterer` ([PR #156](https://github.com/TutteInstitute/toponymy/pull/156)), base `Clusterer` types & `EVoCClusterer` ([PR #220](https://github.com/TutteInstitute/toponymy/pull/220)), and `PrecomputedClusterer` with tree validation & scikit-learn conventions ([PR #223](https://github.com/TutteInstitute/toponymy/pull/223), [PR #227](https://github.com/TutteInstitute/toponymy/pull/227)).
+  Contributed core clustering architecture, adapters, and prompt-limit fixes across 7 merged PRs: `PLSCANClusterer` wrapper ([PR #156](https://github.com/TutteInstitute/toponymy/pull/156)), base `Clusterer` types & `EVoCClusterer` ([PR #220](https://github.com/TutteInstitute/toponymy/pull/220)), `PrecomputedClusterer` with tree validation & scikit-learn conventions ([PR #223](https://github.com/TutteInstitute/toponymy/pull/223), [PR #227](https://github.com/TutteInstitute/toponymy/pull/227)), `PLSCANClusterer` & `KMeansClusterer` ([PR #233](https://github.com/TutteInstitute/toponymy/pull/233)), `ToponymyClusterer` adapter ([PR #236](https://github.com/TutteInstitute/toponymy/pull/236)), and honoring `TopicNamerTemplate` input limits ([PR #263](https://github.com/TutteInstitute/toponymy/pull/263)).
 
-- **[IBM / spnl](https://github.com/IBM/spnl)** &nbsp; ![PR Merged](https://img.shields.io/badge/PR-Merged-blueviolet?style=flat-square)<br>
+- **[Shopify / theme-tools](https://github.com/Shopify/theme-tools)** &nbsp; ![PR Merged](https://img.shields.io/badge/PR-Merged-blueviolet?style=flat-square)<br>
+  Added `requireOther` validation to `MatchingTranslations` in Shopify Theme Check to report missing plural forms in storefront default locale files.<br>
+  [PR #1292](https://github.com/Shopify/theme-tools/pull/1292)
+
+- **[IBM-Labs / spnl](https://github.com/IBM-Labs/spnl)** &nbsp; ![PR Merged](https://img.shields.io/badge/PR-Merged-blueviolet?style=flat-square)<br>
   Fixed GCE exit-code bucket selection in cloud-config CLI resolution for GenAI query planning benchmark runs.<br>
-  [PR #967](https://github.com/IBM/spnl/pull/967)
+  [PR #967](https://github.com/IBM-Labs/spnl/pull/967)
 
 - **[Google / webcrypto.dart](https://github.com/google/webcrypto.dart)** &nbsp; ![PR Merged](https://img.shields.io/badge/PR-Merged-blueviolet?style=flat-square)<br>
   Extracted runnable `AesGcmSecretKey.importRawKey` documentation example with region references for Dart static analysis and verification.<br>
@@ -56,10 +60,6 @@ Upstream contributions to open source projects, runtimes, and developer ecosyste
 - **[Tutte Institute / toponymy](https://github.com/TutteInstitute/toponymy)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
   Refactored pipeline and clustering ownership to cleanly decouple cluster membership, feature extraction, prompts, and topic naming.<br>
   [PR #211](https://github.com/TutteInstitute/toponymy/pull/211)
-
-- **[Shopify / theme-tools](https://github.com/Shopify/theme-tools)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
-  Added `requireOther` validation to `MatchingTranslations` in Shopify Theme Check to report missing plural forms in storefront locale files.<br>
-  [PR #1292](https://github.com/Shopify/theme-tools/pull/1292)
 
 - **[OpenAI / build-hours](https://github.com/openai/build-hours)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
   Restored local image generation demo assets and resolved broken screenshot references.<br>
