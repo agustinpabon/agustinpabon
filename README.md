@@ -57,10 +57,6 @@ Upstream contributions to open source projects, runtimes, and developer ecosyste
 - **[storytold / photocraft](https://github.com/storytold/photocraft)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
   Contributed UI rendering and stress-testing in pure Rust: live canvas hover preview for Layer Style blend modes ([PR #5961](https://github.com/storytold/photocraft/pull/5961)) and automated window resize stress-test harness ([PR #7310](https://github.com/storytold/photocraft/pull/7310)).
 
-- **[Tutte Institute / toponymy](https://github.com/TutteInstitute/toponymy)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
-  Refactored pipeline and clustering ownership to cleanly decouple cluster membership, feature extraction, prompts, and topic naming.<br>
-  [PR #211](https://github.com/TutteInstitute/toponymy/pull/211)
-
 - **[OpenAI / build-hours](https://github.com/openai/build-hours)** &nbsp; ![PR Open](https://img.shields.io/badge/PR-Open-2ea44f?style=flat-square)<br>
   Restored local image generation demo assets and resolved broken screenshot references.<br>
   [PR #35](https://github.com/openai/build-hours/pull/35)
